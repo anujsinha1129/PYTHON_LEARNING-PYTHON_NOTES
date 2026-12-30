@@ -9,4 +9,4 @@ def generate_bill(item,price,quantity=1,discount=0,tax_rate=0.05):
 generate_bill("Apple", 50000)
 generate_bill("banana",50000,10)
 generate_bill("Apple", 50000,discount=10,tax_rate=0.18)
-generate_bill("Apple", 50000,2,10,0.05)
+generate_bill("Appleee", 50000,2,10,0.05)
